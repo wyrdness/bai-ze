@@ -1,0 +1,441 @@
+{
+  "category": "MYTHOLOGICAL_CREATURE",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/bai-ze",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "bai-ze",
+    "name": "Bai Ze",
+    "aliases": [
+      {
+        "name": "白澤",
+        "language": "Chinese (Traditional)",
+        "meaning": "White Marsh"
+      },
+      {
+        "name": "白泽",
+        "language": "Chinese (Simplified)",
+        "meaning": "White Marsh"
+      },
+      {
+        "name": "Hakutaku",
+        "language": "Japanese",
+        "region": "Japan"
+      },
+      {
+        "name": "Baek-taek",
+        "language": "Korean",
+        "region": "Korea"
+      }
+    ],
+    "category": "MYTHOLOGICAL_CREATURE",
+    "subcategory": "Divine Beast / Chimera",
+    "tags": [
+      "chinese-mythology",
+      "divine-beast",
+      "chimera",
+      "wisdom",
+      "prophecy",
+      "protection",
+      "yokai",
+      "auspicious",
+      "supernatural-knowledge",
+      "demon-lore"
+    ],
+    "status": "mythological",
+    "description": {
+      "summary": "A divine chimeric creature from Chinese mythology that possesses complete knowledge of all supernatural beings and demons. The Bai Ze appears as a white beast with multiple eyes, horns, and the ability to speak human languages.",
+      "full": "The Bai Ze (白澤) is a legendary creature from Chinese mythology, renowned as the ultimate authority on supernatural beings, demons, ghosts, and monsters. Described as having a white, lion-like or ox-like body covered with multiple eyes (typically nine), the creature possesses the gift of human speech and encyclopedic knowledge of 11,520 types of supernatural entities. According to legend, the Bai Ze appeared to the Yellow Emperor (Huangdi) and shared its vast knowledge to help humanity defend against evil spirits and malevolent creatures. The creature is considered highly auspicious, bringing good fortune and protection wherever it appears. Images and depictions of Bai Ze have been used as talismans against evil throughout Chinese, Japanese, and Korean history. The Bai Ze represents wisdom, divine knowledge, and the power of understanding to overcome supernatural threats."
+    },
+    "etymology": {
+      "origin": "The name combines 白 (bái, 'white') and 澤 (zé, 'marsh' or 'beneficence'). The name can be interpreted as 'White Marsh' or 'White Beneficence,' emphasizing its pure, auspicious nature.",
+      "meaning": "White Marsh or White Beneficence - symbolizing purity and benevolent wisdom",
+      "first_use": "Tang Dynasty texts (618-907 CE), though the legend may be older"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "MYTHOLOGICAL_CREATURE",
+      "type": "Divine Beast",
+      "subtype": "Chimera / Knowledge Entity",
+      "variant": "Chinese"
+    },
+    "related_phenomena": {
+      "id": "qilin",
+      "name": "Qilin",
+      "relationship": "similar",
+      "description": "Another Chinese divine auspicious beast"
+    },
+    {
+      "id": "chimera",
+      "name": "Chimera",
+      "relationship": "comparative",
+      "description": "Western multi-form creature; Bai Ze shares chimeric nature"
+    },
+    {
+      "id": "sphinx",
+      "name": "Sphinx",
+      "relationship": "cultural_parallel",
+      "description": "Egyptian/Greek creature associated with riddles and wisdom"
+    }
+  },
+
+  "characteristics": {
+    "physical": {
+      "height": {
+        "note": "Described as large beast, comparable to ox or large lion",
+        "confidence": "mythological"
+      },
+      "coloration": [
+        "pure white fur/hide",
+        "sometimes described with golden highlights"
+      ],
+      "features": [
+        {
+          "feature": "Multiple eyes",
+          "description": "Typically depicted with nine eyes covering its body - on face, flanks, and body",
+          "frequency": "always"
+        },
+        {
+          "feature": "Horns",
+          "description": "Multiple horns on head, sometimes described as antler-like",
+          "frequency": "common"
+        },
+        {
+          "feature": "Lion-like or ox-like body",
+          "description": "Body resembles large quadruped, with features of both lion and ox",
+          "frequency": "always"
+        },
+        {
+          "feature": "Pure white coloration",
+          "description": "Entirely white, symbolizing purity and divine nature",
+          "frequency": "always"
+        },
+        {
+          "feature": "Mane",
+          "description": "Often depicted with flowing mane",
+          "frequency": "common"
+        },
+        {
+          "feature": "Long tail",
+          "description": "Flowing tail, sometimes depicted as lion-like",
+          "frequency": "common"
+        }
+      ],
+      "morphology": "Chimeric quadruped combining features of lion, ox, and other animals. Pure white coloration with multiple eyes distributed across its body. Large, majestic appearance befitting divine status."
+    },
+    "abilities": [
+      {
+        "ability": "Omniscient knowledge of supernatural beings",
+        "description": "Possesses complete knowledge of all 11,520 types of demons, ghosts, monsters, and supernatural entities",
+        "frequency": "always",
+        "evidence_level": "mythological"
+      },
+      {
+        "ability": "Human speech",
+        "description": "Can speak all human languages fluently",
+        "frequency": "always",
+        "evidence_level": "mythological"
+      },
+      {
+        "ability": "Prophecy and divination",
+        "description": "Can predict future events and warn of supernatural dangers",
+        "frequency": "common",
+        "evidence_level": "mythological"
+      },
+      {
+        "ability": "Protective aura",
+        "description": "Its presence wards off evil spirits and malevolent entities",
+        "frequency": "always",
+        "evidence_level": "mythological"
+      },
+      {
+        "ability": "Teach supernatural knowledge",
+        "description": "Shares its encyclopedic knowledge with worthy humans",
+        "frequency": "occasional",
+        "evidence_level": "mythological"
+      },
+      {
+        "ability": "Detection of evil",
+        "description": "Can identify disguised demons and malevolent beings",
+        "frequency": "always",
+        "evidence_level": "mythological"
+      }
+    ],
+    "behavior": {
+      "activity_period": "any time",
+      "disposition": "benevolent",
+      "social_structure": "solitary",
+      "habitat_preference": [
+        "sacred mountains",
+        "remote wilderness",
+        "appears to worthy rulers"
+      ],
+      "patterns": [
+        "Appears only to virtuous rulers or in times of great need",
+        "Shares knowledge freely with the worthy",
+        "Disappears after imparting wisdom",
+        "Brings good fortune wherever it appears",
+        "Never harms innocent beings"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Legendary creature from Chinese mythology, later adopted into Japanese (as Hakutaku) and Korean folklore. Appears primarily in East Asian cultural traditions.",
+      "continents": ["Asia"],
+      "countries": ["China", "Japan", "Korea"],
+      "regions": [
+        "Throughout China (in legend)",
+        "Japan (as Hakutaku)",
+        "Korea (as Baek-taek)"
+      ]
+    },
+    "temporal": {
+      "first_recorded": {
+        "date": "Tang Dynasty (618-907 CE)",
+        "circa": true,
+        "source": "Classical Chinese texts, though legend may predate written records"
+      },
+      "legendary_periods": [
+        {
+          "period": "Yellow Emperor era",
+          "description": "Mythical encounter between Bai Ze and Huangdi (Yellow Emperor), founding legend"
+        },
+        {
+          "period": "Tang Dynasty onwards",
+          "description": "Formalization in literature and use as protective talisman"
+        }
+      ]
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Rooted in ancient Chinese mythology and the reverence for divine beasts. The Bai Ze represents the Chinese belief in auspicious creatures that appear to worthy rulers and bring blessings. Connected to broader traditions of divine beasts like the Qilin, Phoenix, and Dragon.",
+      "earliest_accounts": "The founding legend describes the Bai Ze appearing to the Yellow Emperor (Huangdi) on Mount Kunlun, where it shared knowledge of 11,520 supernatural beings. This encounter became foundational to Chinese demonology and exorcism practices.",
+      "folklore_connections": "Part of the broader Chinese tradition of divine beasts (shenxian). Related to catalogues of demons and ghosts in Chinese literature. Influenced Japanese yokai classification systems."
+    },
+    "timeline": [
+      {
+        "date": "Mythical antiquity",
+        "event": "Encounter with Yellow Emperor",
+        "significance": "Legendary meeting where Bai Ze shares supernatural knowledge with Huangdi",
+        "source": "Classical Chinese mythology"
+      },
+      {
+        "date": "Tang Dynasty (618-907)",
+        "event": "Literary formalization",
+        "significance": "Bai Ze appears in written texts; 'Bai Ze Tu' (Pictures of Bai Ze) catalogues created",
+        "source": "Tang Dynasty texts"
+      },
+      {
+        "date": "Song Dynasty (960-1279)",
+        "event": "Popular talisman use",
+        "significance": "Bai Ze images widely used as protective charms against disease and evil",
+        "source": "Song Dynasty records"
+      },
+      {
+        "date": "Edo Period Japan (1603-1867)",
+        "event": "Hakutaku adoption",
+        "significance": "Bai Ze adopted into Japanese folklore as Hakutaku; appears in yokai encyclopedias",
+        "source": "Japanese yokai texts"
+      },
+      {
+        "date": "19th-20th centuries",
+        "event": "Continued cultural presence",
+        "significance": "Bai Ze continues to appear in art, literature, and as protective symbol",
+        "source": "Modern East Asian culture"
+      },
+      {
+        "date": "Modern era",
+        "event": "Global recognition",
+        "significance": "Appears in anime, manga, video games, and international media",
+        "source": "Contemporary popular culture"
+      }
+    ],
+    "modern_era": "Today, Bai Ze remains an important figure in Chinese, Japanese, and Korean culture. It appears in modern anime, manga, video games, and literature as a symbol of wisdom and supernatural knowledge. The creature is still used as a protective symbol and appears in traditional art and festivals."
+  },
+
+  "accounts": {
+    "statistics": {
+      "mythological_texts": 30,
+      "artistic_depictions": 500,
+      "modern_references": 1000
+    },
+    "notable": [
+      {
+        "id": "bai-ze-yellow-emperor",
+        "name": "The Yellow Emperor's Encounter",
+        "date": {
+          "value": "Mythical antiquity",
+          "precision": "legendary"
+        },
+        "location": {
+          "description": "Mount Kunlun",
+          "country": "China (mythological)",
+          "region": "Mythical sacred mountain"
+        },
+        "description": "The foundational legend describes Emperor Huangdi (Yellow Emperor) traveling to Mount Kunlun where he encountered the Bai Ze. The divine beast spoke to the Emperor in human language and shared complete knowledge of 11,520 types of supernatural beings, including their names, characteristics, and methods to protect against them. This knowledge was recorded in the 'Bai Ze Tu' (Pictures of Bai Ze) and became the foundation for Chinese demonology.",
+        "credibility": {
+          "rating": "mythological",
+          "factors": [
+            "Foundational myth of Chinese culture",
+            "No historical verification possible",
+            "Culturally significant regardless of historicity",
+            "Influenced centuries of folklore and practice"
+          ],
+          "notes": "A mythological account with profound cultural impact on Chinese supernatural beliefs and practices."
+        }
+      }
+    ]
+  },
+
+  "evidence": {
+    "historical": [
+      {
+        "type": "literary",
+        "name": "Classical Chinese texts",
+        "description": "Tang Dynasty and later texts describing the Bai Ze and its knowledge",
+        "status": "historical",
+        "analysis": "Valuable mythological and cultural records"
+      },
+      {
+        "type": "artistic",
+        "name": "Traditional paintings and scrolls",
+        "description": "Numerous artistic depictions of Bai Ze from various dynasties",
+        "status": "verified",
+        "analysis": "Demonstrates cultural importance and consistent iconography"
+      },
+      {
+        "type": "talismanic",
+        "name": "Protective amulets and charms",
+        "description": "Historical use of Bai Ze images as protective talismans",
+        "status": "verified",
+        "analysis": "Shows practical cultural application of the myth"
+      }
+    ]
+  },
+
+  "theories": {
+    "mythological_origins": [
+      {
+        "name": "Divine Knowledge Personification",
+        "description": "Bai Ze represents the personification of encyclopedic knowledge and wisdom, particularly regarding the supernatural realm. The myth reflects human desire to understand and control supernatural forces.",
+        "proponents": ["Mythology scholars"],
+        "evidence_cited": ["Encyclopedic nature of knowledge", "Teaching role", "Protective function"]
+      },
+      {
+        "name": "Imperial Legitimacy Symbol",
+        "description": "The Bai Ze's appearance to the Yellow Emperor serves to legitimize imperial authority through divine favor and supernatural sanction.",
+        "proponents": ["Historical scholars"],
+        "evidence_cited": ["Appears only to worthy rulers", "Grants knowledge for ruling", "Auspicious omen"]
+      },
+      {
+        "name": "Cultural Anxiety Management",
+        "description": "The Bai Ze myth provided a framework for understanding and managing fear of the supernatural by cataloging and naming demons and spirits.",
+        "proponents": ["Anthropologists"],
+        "evidence_cited": ["Comprehensive cataloging of threats", "Methods of protection provided", "Talismanic use"]
+      }
+    ]
+  },
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Protective talisman use across East Asia",
+        "Inclusion in demon catalogues (Bai Ze Tu)",
+        "Artistic depictions in temples and homes",
+        "Festival appearances"
+      ],
+      "stories": [
+        "The Yellow Emperor's Encounter at Mount Kunlun",
+        "Various tales of Bai Ze appearing to warn of disasters",
+        "Stories of Bai Ze images protecting against plague and evil"
+      ],
+      "beliefs": "Bai Ze represents divine wisdom and benevolent protection. Its image is believed to ward off evil spirits, disease, and misfortune. The creature embodies the principle that knowledge and understanding are the best defenses against supernatural threats."
+    },
+    "religious_significance": {
+      "religions": ["Taoism", "Chinese Folk Religion", "Buddhism (peripherally)"],
+      "significance": "The Bai Ze is venerated as a divine beast (shenxian) with protective and auspicious properties. It appears in Taoist texts and practices related to exorcism and demon lore. The creature is sometimes included in Buddhist protective deities.",
+      "sensitivity_note": "⚠️ CULTURAL NOTE: The Bai Ze is a revered figure in Chinese, Japanese, and Korean culture with deep religious and philosophical significance. Approach with respect for these cultural traditions."
+    },
+    "popular_culture": {
+      "literature": [
+        "Classical Chinese texts and encyclopedias",
+        "Japanese yokai encyclopedias (Edo period)",
+        "Modern fantasy novels featuring Bai Ze",
+        "Chinese historical fiction"
+      ],
+      "film_tv": [
+        "Various Chinese historical dramas",
+        "Anime featuring Hakutaku",
+        "Fantasy series with divine beast characters"
+      ],
+      "games": [
+        "Touhou Project (as character Keine Kamishirasawa)",
+        "Various Chinese RPGs and mobile games",
+        "Shin Megami Tensei series",
+        "Onmyoji (mobile game)"
+      ],
+      "other": [
+        "Traditional art and calligraphy",
+        "Protective talismans sold at temples",
+        "Cultural festivals",
+        "Modern design and fashion"
+      ]
+    }
+  },
+
+  "research": {
+    "academic_studies": [
+      {
+        "focus": "Mythology and comparative religion",
+        "description": "Study of Bai Ze as divine knowledge figure in comparative mythological context"
+      },
+      {
+        "focus": "Art history",
+        "description": "Analysis of Bai Ze iconography across dynasties and cultures"
+      },
+      {
+        "focus": "Folklore transmission",
+        "description": "Research into how Bai Ze legends spread from China to Japan and Korea"
+      }
+    ]
+  },
+
+  "sources": [
+    {
+      "id": "classical-texts",
+      "type": "historical",
+      "title": "Classical Chinese Texts (Tang Dynasty onwards)",
+      "date": "618-907 CE onwards",
+      "language": "Classical Chinese"
+    },
+    {
+      "id": "yokai-encyclopedias",
+      "type": "historical",
+      "title": "Japanese Yokai Encyclopedias (Edo Period)",
+      "date": "1603-1867",
+      "language": "Japanese"
+    }
+  ]
+}
